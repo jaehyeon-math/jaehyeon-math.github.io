@@ -7,7 +7,7 @@ subtitle:
 
 These are solutions to Exercise problems of “Introduction to Commutative Algebra" written by M. F. Atiyah and I. G. MacDonald.
 
-**<span style="color:red">WARNING</span>** This solution is written for self-study purposes and to consolidate my understanding. **I do not take responsibility for any disadvantages resulting from the use of this solution. It is at your own risk**. If you find any typos or errors in this solution, please feel free to contact me via email at 
+**<span style="color:red">WARNING</span>** This solutions are written for self-study purposes and to consolidate my understanding. **I do not take responsibility for any disadvantages resulting from the use of this solution. It is at your own risk**. If you find any typos or errors in this solution, please feel free to contact me via email at 
 [removed@example.com](mailto:removed@example.com) or [removed@example.com](mailto:removed@example.com)
 
 (Currently I uploaded a solution for Chapter 1 only. The rest of the slutions will be uploaded later.)
