@@ -162,6 +162,12 @@ majoring in mathematics.</p>
             <div class="table-responsive">
               <table class="table table-sm table-borderless">
               
+                <tr>
+                  <th scope="row">Jul 19, 2023</th>
+                  <td>
+                    <a class="news-title" href="/blog/2023/LA-post-1/">Natural Isomorphisms with Non-Natural Looking Inverses</a>
+                  </td>
+                </tr>
               </table>
             </div>
           </div>
@@ -232,7 +238,9 @@ majoring in mathematics.</p>
     <!-- MathJax -->
   <script type="text/javascript">
     window.MathJax = {
+      loader: {load: ['[tex]/mathtools']},
       tex: {
+        packages: {'[+]': ['mathtools']},
         tags: 'ams'
       }
     };
